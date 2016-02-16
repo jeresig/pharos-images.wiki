@@ -26,7 +26,7 @@ Example: Frick and NGA: `"en"`, Zeri: `"it"`
 
 ##### `images` (Array of Strings, **Required**)
 
-A list of file names representing the images associated with the artwork.
+A list of file names representing the images associated with the artwork. These names should match the names of the images that were previously uploaded to the service.
 
 Example:
 
