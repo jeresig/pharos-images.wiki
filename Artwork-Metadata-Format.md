@@ -1,4 +1,4 @@
-The artwork metadata should be formatted as a single `.json` file containing an array of objects, one for each artwork record.
+The artwork metadata should be formatted as a single `.json` file containing an array of objects, one for each artwork record. I recommend using a tool like [JSONLint](http://jsonlint.com/) to verify that the format of the JSON file is correct.
 
 ## Sample Data
 
